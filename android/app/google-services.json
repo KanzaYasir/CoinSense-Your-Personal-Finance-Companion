@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1056759180241",
+    "project_id": "coinsense-352fa",
+    "storage_bucket": "coinsense-352fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056759180241:android:7f34334e0d2e3406fb0ef0",
+        "android_client_info": {
+          "package_name": "com.example.coin_sense"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLPyUe2jUbhM76atMU-OqmW18k3jM7Q48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
